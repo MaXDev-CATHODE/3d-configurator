@@ -130,6 +130,12 @@ export const Overlay = () => {
       {/* Footer text */}
       <div className="absolute bottom-8 left-8 text-white/30 text-xs tracking-widest">
         Obracaj model używając myszy. Przybliżaj rolką.
+        <a
+          href="https://sentinel-systems.pl/realizacje/"
+          className="mt-2 block text-white/40 hover:text-white/80 underline underline-offset-2 transition-colors normal-case tracking-normal"
+        >
+          Realizacja: Sentinel Audit Systems
+        </a>
       </div>
 
     </div>
