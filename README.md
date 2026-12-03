@@ -50,3 +50,7 @@ Aplikacja oparta jest na nowoczesnym stosie technologicznym, zoptymalizowanym po
 
 ---
 *Projekt zrealizowany jako dowód biegłości w tworzeniu interaktywnych doświadczeń 3D na potrzeby nowoczesnej sieci.*
+
+---
+
+Zbudowane przez **Sentinel Audit Systems** — studio inżynierskie stron, aplikacji i integracji: [sentinel-systems.pl](https://sentinel-systems.pl/)
